@@ -1,0 +1,40 @@
+.birthday-container {
+  background: #ffe4ec;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.birthday-image {
+  width: 200px;
+  margin-bottom: 24px;
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  width: 30cm;
+  max-width: 100vw;
+  margin-left: auto;
+  margin-right: auto;
+}
+input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #ffb6c1;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.birthday-message {
+  font-size: 2rem;
+  color: #d6336c;
+  font-weight: bold;
+}
